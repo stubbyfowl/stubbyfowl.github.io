@@ -306,7 +306,10 @@ main {
 .stat .lbl { display: block; font-size: 13px; line-height: 1.45; color: var(--muted); }
 .stat .lbl strong { display: block; color: var(--ink); font-weight: 600; }
 
-.fine { display: block; margin-top: 3px; font-size: 6.5px; letter-spacing: 0.2px; color: #b3b6bf; }
+.fine { display: block; margin-top: 3px; font-size: 5.5px; letter-spacing: 0.2px; color: #cfd2d8; }
+.stat .lbl strong.gpa-label { font-size: 16px; }
+.gpa-star { margin-left: 2px; font-size: 10px; vertical-align: super; color: #e2e4e8; }
+.stats-note { margin: 4px 0 0; font-size: 1pt; line-height: 1; color: #cfd2d8; text-align: right; }
 .faint { font-size: 9px; font-weight: 400; letter-spacing: 0.2px; color: #b3b6bf; }
 .profile .fine { display: inline; margin: 0; }
 
