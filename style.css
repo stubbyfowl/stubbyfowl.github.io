@@ -306,7 +306,8 @@ main {
 .stat .lbl { display: block; font-size: 13px; line-height: 1.45; color: var(--muted); }
 .stat .lbl strong { display: block; color: var(--ink); font-weight: 600; }
 
-.fine { display: block; margin-top: 3px; font-size: 8px; letter-spacing: 0.2px; color: var(--muted); }
+.fine { display: block; margin-top: 3px; font-size: 6.5px; letter-spacing: 0.2px; color: #b3b6bf; }
+.faint { font-size: 9px; font-weight: 400; letter-spacing: 0.2px; color: #b3b6bf; }
 .profile .fine { display: inline; margin: 0; }
 
 /* ---------- Press ---------- */
