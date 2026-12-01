@@ -3,23 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Sidak Mann</title>
-  <meta name="description" content="Sidak Mann — Brophy College Preparatory student, founder of WheresMyWater.org (featured on ABC15), founder of Strygonia, genomics research with an NAU professor, NASA Space Apps team leader, and Arizona's top youth polo player in his age group.">
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
-  <link rel="manifest" href="site.webmanifest">
+  <title>Sidak Mann — Founder, Engineer, Researcher</title>
+  <meta name="description" content="Sidak Mann is a Brophy College Preparatory student, founder of Strygonia and WheresMyWater.org (featured on ABC15), NAU genomics research collaborator, and NASA Space Apps team leader.">
+  <meta name="author" content="Sidak Mann">
+  <meta name="theme-color" content="#f3f1ea">
+  <link rel="canonical" href="https://sidakmann.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sidak Mann">
+  <meta property="og:title" content="Sidak Mann — Founder, Engineer, Researcher">
+  <meta property="og:description" content="Sidak Mann is a Brophy College Preparatory student, founder of Strygonia and WheresMyWater.org (featured on ABC15), NAU genomics research collaborator, and NASA Space Apps team leader.">
+  <meta property="og:url" content="https://sidakmann.com/">
+  <meta property="og:image" content="https://sidakmann.com/images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sidak Mann — Founder, Engineer, Researcher">
+  <meta name="twitter:description" content="Sidak Mann is a Brophy College Preparatory student, founder of Strygonia and WheresMyWater.org (featured on ABC15), NAU genomics research collaborator, and NASA Space Apps team leader.">
+  <meta name="twitter:image" content="https://sidakmann.com/images/og-card.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261119">
+  <link rel="stylesheet" href="style.css?v=20261130">
 </head>
 <body>
-  <nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav aria-label="Main">
     <div class="nav-inner">
       <a class="nav-brand" href="index.html">SIDAK MANN</a>
       <div class="nav-links" id="nav-links">
-        <a href="index.html" class="active">About</a>
+        <a href="index.html" class="active" aria-current="page">About</a>
         <a href="research.html">Research</a>
         <a href="businesses.html">Businesses</a>
         <a href="projects.html">Projects</a>
@@ -27,16 +44,16 @@
         <a href="hobby-projects.html">Fun</a>
         <a class="nav-cta" href="Sidak_Mann_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">&#9776;</button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">&#9776;</button>
     </div>
   </nav>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div>
         <div class="eyebrow">Brophy College Preparatory &middot; Class of 2029</div>
         <h1>Sidak<br><span>Mann</span></h1>
-        <p class="lede">I build things people actually use. I founded <strong>WheresMyWater.org</strong>, a free water-access tool <strong>featured on ABC15</strong> that reached <strong>28,800+ unique visitors in a single month</strong>. I founded <strong>Strygonia</strong> <strong>by myself</strong>: I designed its circuit board, wrote its firmware, and shipped its desktop app on three operating systems. I teamed up with an <strong>NAU professor</strong> to bring a <strong>published genomics tool</strong> back to life after six years without a working build. Away from the screen, I put in <strong>a month of hard labor and service in Peru</strong>, and I'm <strong>Arizona's #1 polo player in my age group</strong>.</p>
+        <p class="lede">I build things people actually use. I founded <strong>WheresMyWater.org</strong>, a free water-access tool <strong>featured on ABC15</strong> that reached <strong>28,800+ unique visitors in a single month</strong>, and I built the hardware company <strong>Strygonia</strong> entirely on my own. I teamed up with an <strong>NAU professor</strong> to bring a <strong>published genomics tool</strong> back to life, and I led <strong>Team Trojans at NASA Space Apps</strong>. Away from the screen, I put in <strong>a month of hard labor in Peru</strong>, and I'm <strong>Arizona's #1 polo player in my age group</strong>.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="Sidak_Mann_Resume.pdf" target="_blank" rel="noopener">View Resume</a>
           <a class="btn" href="mailto:sidaksmann@gmail.com">Get in Touch</a>
@@ -47,7 +64,7 @@
         </div>
       </div>
       <figure class="hero-photo">
-        <img src="images/sidak.jpg" alt="Portrait of Sidak Mann">
+        <img fetchpriority="high" src="images/sidak.jpg" alt="Portrait of Sidak Mann">
         <figcaption>Scottsdale, Arizona</figcaption>
       </figure>
     </section>
@@ -111,7 +128,7 @@ libncurses.so.5: not found</span>
 
         <article class="card card-img">
           <span class="badge">Featured on ABC15</span>
-          <img src="images/wheresmywater-site.jpg" alt="The WheresMyWater.org homepage">
+          <img loading="lazy" decoding="async" src="images/wheresmywater-site.jpg" alt="The WheresMyWater.org homepage">
           <div class="card-body">
             <h3><a href="https://wheresmywater.org" target="_blank" rel="noopener">WheresMyWater.org</a></h3>
             <div class="role">Founder &middot; Nonprofit &middot; 2026</div>
@@ -126,7 +143,7 @@ libncurses.so.5: not found</span>
 
         <article class="card card-img">
           <span class="badge">Solo Founder &amp; CEO</span>
-          <img src="images/blackbox-board.jpg" alt="The BlackBox circuit board, designed by Sidak in KiCad">
+          <img loading="lazy" decoding="async" src="images/blackbox-board.jpg" alt="The BlackBox circuit board, designed by Sidak in KiCad">
           <div class="card-body">
             <h3><a href="https://strygonia.com" target="_blank" rel="noopener">Strygonia</a></h3>
             <div class="role">Founder &amp; CEO &middot; Solo-Built Hardware Company &middot; 2026</div>
@@ -140,21 +157,22 @@ libncurses.so.5: not found</span>
         </article>
 
         <article class="card card-img">
-          <img src="images/messaging.jpg" alt="">
+          <span class="badge">NASA Space Apps &middot; Team Lead</span>
+          <img loading="lazy" decoding="async" src="images/vigil-demo.jpg" alt="Vigil comparing two astronauts' heart rates against each person's own normal range">
           <div class="card-body">
-            <h3>GhostLink</h3>
-            <div class="role">Solo Build &middot; Encrypted Messaging &middot; 2025</div>
+            <h3>Vigil</h3>
+            <div class="role">Team Leader &middot; NASA Space Apps Challenge &middot; 2026</div>
             <ul class="proof">
-              <li>Built an <strong>end-to-end encrypted</strong> messaging app <strong>solo</strong>, from backend to deployment</li>
-              <li>Shipped it on <strong>5 platforms</strong>: iOS, macOS, Windows, Linux, and Tizen OS</li>
-              <li>Threads, replies, editing, GIFs, themes, and a <strong>hidden interface</strong></li>
+              <li>Led <strong>Team Trojans</strong> to build an <strong>offline health monitor for astronauts</strong> on long missions</li>
+              <li>Learns each astronaut's own normal and flags slow drift in heart, immune, bone, behavior, and radiation data</li>
+              <li>Built on real <strong>NASA data</strong>, including <strong>167 solar storms</strong> and NASA-STD-3001 limits</li>
             </ul>
-            <a class="card-link stretch" href="projects.html#ghostlink">See the project &rarr;</a>
+            <a class="card-link stretch" href="projects.html#nasa-space-apps">See the project &rarr;</a>
           </div>
         </article>
 
         <article class="card card-img">
-          <img src="images/polo.jpg" alt="Sidak on horseback with a polo mallet">
+          <img loading="lazy" decoding="async" src="images/polo.jpg" alt="Sidak on horseback with a polo mallet">
           <div class="card-body">
             <h3>Polo &amp; Equestrian</h3>
             <div class="role">Competitor &middot; Riding Since Age 8</div>
@@ -169,8 +187,8 @@ libncurses.so.5: not found</span>
 
         <article class="card card-img card-feature">
           <div class="photo-pair">
-          <figure><img src="images/peru-work.jpg" alt="Shoveling gravel at a construction site during Brophy's Peru service immersion" style="object-position: 45% 50%"><figcaption>The work</figcaption></figure>
-          <figure><img src="images/peru-machu-picchu.jpg" alt="Sidak at Machu Picchu" style="object-position: 38% 50%"><figcaption>The view</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="images/peru-work.jpg" alt="Shoveling gravel at a construction site during Brophy's Peru service immersion" style="object-position: 45% 50%"><figcaption>The work</figcaption></figure>
+          <figure><img loading="lazy" decoding="async" src="images/peru-machu-picchu.jpg" alt="Sidak at Machu Picchu" style="object-position: 38% 50%"><figcaption>The view</figcaption></figure>
         </div>
           <div class="card-body">
             <h3>A Month of Hard Labor in Peru</h3>
@@ -195,9 +213,9 @@ libncurses.so.5: not found</span>
       </div>
       <div class="grid grid-3">
         <a class="card mini" href="businesses.html#sidaks-websites">
-          <div class="kicker">Founder &middot; 2026</div>
+          <div class="kicker">Founder &middot; Web Studio</div>
           <h3>Sidak's Websites</h3>
-          <p>I design, build, and launch websites for local businesses, then use their traffic data to bring them more customers.</p>
+          <p>My first paid client: rebuilding a dental practice's <strong>745-page site</strong>, found with outreach software I wrote myself.</p>
         </a>
         <a class="card mini" href="projects.html#cubesat">
           <div class="kicker">Committee Member</div>
@@ -205,9 +223,9 @@ libncurses.so.5: not found</span>
           <p>Part of the team behind <strong>three satellite launches</strong>. Did <strong>hands-on semiconductor manufacturing and testing</strong> in ASU's MacroTechnology Works fab while researching solar cells.</p>
         </a>
         <a class="card mini" href="projects.html#debate">
-          <div class="kicker">World Schools &middot; Impromptu</div>
+          <div class="kicker">4 Events &middot; 2nd at Toro</div>
           <h3>Speech &amp; Debate</h3>
-          <p>My World Schools Debate team took <strong>2nd place at Toro</strong>. I also compete in Public Forum, Original Oratory, and Impromptu, and have taken part in events with the Arizona House of Representatives.</p>
+          <p>World Schools Debate, Public Forum, Original Oratory, and Impromptu. My World Schools team took <strong>2nd place at Toro</strong>.</p>
         </a>
         <a class="card mini" href="hobby-projects.html#hacks">
           <div class="kicker">Hardware Hacking</div>
@@ -231,7 +249,7 @@ libncurses.so.5: not found</span>
       <div class="section-head">
         <div>
           <div class="eyebrow">Profile</div>
-          <h2>Education &amp; skills</h2>
+          <h2>Education, skills &amp; honors</h2>
         </div>
       </div>
       <div class="profile">
@@ -245,16 +263,18 @@ libncurses.so.5: not found</span>
           <div class="label">Technical Skills</div>
           <dl>
             <div><dt>Languages</dt><dd>C++, C, Python, Kotlin, TypeScript/JavaScript, HTML/CSS</dd></div>
-            <div><dt>Embedded &amp; Systems</dt><dd>STM32 / ARM Cortex-M, KiCad, JLCPCB PCBA, Linux internals, ADB</dd></div>
-            <div><dt>Web &amp; Tools</dt><dd>React, Vite, Node.js, Vercel, Cloudflare, Stripe, Git</dd></div>
+            <div><dt>Embedded &amp; Systems</dt><dd>STM32 / ARM Cortex-M, KiCad, JLCPCB PCBA, Linux, Docker, ADB</dd></div>
+            <div><dt>Web &amp; Tools</dt><dd>React, Vite, Electron, Node.js, PySide6, Vercel, Cloudflare, Stripe, Git, conda/bioconda</dd></div>
           </dl>
         </div>
         <div>
-          <div class="label">Athletics</div>
+          <div class="label">Honors</div>
           <dl>
-            <div><dt>Polo &amp; Equestrian</dt><dd>Riding since age 8. #1 in my age group in Arizona</dd></div>
-            <div><dt>Rowing</dt><dd>Brophy crew. Regattas in Arizona, Long Beach, and San Diego</dd></div>
-            <div><dt>Cross Country</dt><dd>Brophy JV, Fall 2025</dd></div>
+            <div><dt>1st Place, Botany</dt><dd>Science Olympiad, Estrella Regional</dd></div>
+            <div><dt>2nd Place, World Schools Debate</dt><dd>Toro tournament</dd></div>
+            <div><dt>Featured on ABC15</dt><dd>For WheresMyWater.org</dd></div>
+            <div><dt>#1 Youth Polo Player</dt><dd>My age group, Arizona</dd></div>
+            <div><dt>Merged into bioconda</dt><dd>NASP packaging fix, Oct 2026</dd></div>
           </dl>
         </div>
       </div>
@@ -286,9 +306,38 @@ libncurses.so.5: not found</span>
     </section>
   </main>
 
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="nav-brand" href="index.html">SIDAK MANN</a>
+        <p>Founder, engineer, and researcher in Scottsdale, Arizona. Brophy College Preparatory, Class of 2029.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="businesses.html">Businesses</a>
+        <a href="projects.html">Projects</a>
+        <a href="sports.html">Sports</a>
+        <a href="hobby-projects.html">Fun</a>
+      </nav>
+      <div class="footer-links">
+        <a href="mailto:sidaksmann@gmail.com">sidaksmann@gmail.com</a>
+        <a href="https://github.com/stubbyfowl/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://instagram.com/stubbyfowl/" target="_blank" rel="noopener">Instagram</a>
+        <a href="Sidak_Mann_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </div>
+    <div class="footer-base">&copy; 2026 Sidak Mann</div>
+  </footer>
+
   <script>
     var t = document.getElementById('nav-toggle'), n = document.getElementById('nav-links');
-    if (t) t.addEventListener('click', function() { n.classList.toggle('open'); t.textContent = n.classList.contains('open') ? '✕' : '☰'; });
+    if (t) t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.textContent = open ? '\u2715' : '\u2630';
+      t.setAttribute('aria-expanded', open);
+      t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
   </script>
 </body>
 </html>

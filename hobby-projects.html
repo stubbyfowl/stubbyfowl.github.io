@@ -3,17 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Sidak Mann — Fun</title>
-  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <title>Fun — Sidak Mann</title>
+  <meta name="description" content="Jailbreaks, custom firmware, and hardware hacks, plus security research, AI, retro gaming, and rocketry.">
+  <meta name="author" content="Sidak Mann">
+  <meta name="theme-color" content="#f3f1ea">
+  <link rel="canonical" href="https://sidakmann.com/hobby-projects.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Sidak Mann">
+  <meta property="og:title" content="Fun — Sidak Mann">
+  <meta property="og:description" content="Jailbreaks, custom firmware, and hardware hacks, plus security research, AI, retro gaming, and rocketry.">
+  <meta property="og:url" content="https://sidakmann.com/hobby-projects.html">
+  <meta property="og:image" content="https://sidakmann.com/images/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fun — Sidak Mann">
+  <meta name="twitter:description" content="Jailbreaks, custom firmware, and hardware hacks, plus security research, AI, retro gaming, and rocketry.">
+  <meta name="twitter:image" content="https://sidakmann.com/images/og-card.jpg">
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96x96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,700;0,800;1,400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=20261119">
+  <link rel="stylesheet" href="style.css?v=20261130">
 </head>
 <body>
-  <nav>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <nav aria-label="Main">
     <div class="nav-inner">
       <a class="nav-brand" href="index.html">SIDAK MANN</a>
       <div class="nav-links" id="nav-links">
@@ -22,14 +41,14 @@
         <a href="businesses.html">Businesses</a>
         <a href="projects.html">Projects</a>
         <a href="sports.html">Sports</a>
-        <a href="hobby-projects.html" class="active">Fun</a>
+        <a href="hobby-projects.html" class="active" aria-current="page">Fun</a>
         <a class="nav-cta" href="Sidak_Mann_Resume.pdf" target="_blank" rel="noopener">Resume</a>
       </div>
-      <button class="nav-toggle" id="nav-toggle" aria-label="Menu">&#9776;</button>
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Open menu" aria-controls="nav-links" aria-expanded="false">&#9776;</button>
     </div>
   </nav>
 
-  <main>
+  <main id="main">
     <header class="page-head">
       <div class="eyebrow">Hacks &amp; Interests</div>
       <h1 class="page-title">Fun</h1>
@@ -45,7 +64,7 @@
       </div>
     <div class="grid grid-2">
       <div class="card card-img">
-        <img src="images/project1.jpeg" alt="Dopamine Jailbreak">
+        <img loading="lazy" decoding="async" src="images/project1.jpeg" alt="Dopamine Jailbreak">
         <div class="card-body">
           <h3>Dopamine Jailbreak &mdash; iPhone 7, iOS 15.8.3</h3>
           <div class="role">iOS Security &middot; Kernel Exploits &middot; ARM64</div>
@@ -57,7 +76,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/project2.jpeg" alt="Luma3DS CFW">
+        <img loading="lazy" decoding="async" src="images/project2.jpeg" alt="Luma3DS CFW">
         <div class="card-body">
           <h3>Luma3DS CFW &mdash; New 3DS XL</h3>
           <div class="role">ARM11/ARM9 &middot; Custom Firmware &middot; Embedded</div>
@@ -69,7 +88,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/project3.jpeg" alt="PS3 CFW">
+        <img loading="lazy" decoding="async" src="images/project3.jpeg" alt="PS3 CFW">
         <div class="card-body">
           <h3>PS3 Slim &mdash; Custom Firmware via USB</h3>
           <div class="role">Cell BE &middot; Hypervisor Bypass &middot; CFW</div>
@@ -81,7 +100,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/project4.jpeg" alt="Switch RCM Jig">
+        <img loading="lazy" decoding="async" src="images/project4.jpeg" alt="Switch RCM Jig">
         <div class="card-body">
           <h3>Nintendo Switch RCM Jig &mdash; Attempted CFW</h3>
           <div class="role">Tegra X1 &middot; RCM Exploit &middot; Hardware Mod</div>
@@ -93,7 +112,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/project5.jpeg" alt="Skylight ADB">
+        <img loading="lazy" decoding="async" src="images/project5.jpeg" alt="Skylight ADB">
         <div class="card-body">
           <h3>Skylight Calendar &mdash; ADB Sideloading &amp; Launcher Swap</h3>
           <div class="role">Android ADB &middot; Sideloading &middot; AOSP</div>
@@ -105,7 +124,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/project6.jpeg" alt="DS R4 Card">
+        <img loading="lazy" decoding="async" src="images/project6.jpeg" alt="DS R4 Card">
         <div class="card-body">
           <h3>DS Lite &mdash; R4 Flashcard &amp; NES Emulation</h3>
           <div class="role">ARM7/ARM9 &middot; Flashcart &middot; Emulation</div>
@@ -116,8 +135,8 @@
         </div>
       </div>
 
-      <div class="card card-img">
-        <img src="images/project7.jpeg" alt="Pi-hole">
+      <div class="card card-img card-feature">
+        <img loading="lazy" decoding="async" src="images/project7.jpeg" alt="Pi-hole">
         <div class="card-body">
           <h3>Pi-hole &mdash; Per-Device DNS Filtering on Raspberry Pi</h3>
           <div class="role">Raspberry Pi &middot; DNS &middot; Networking &middot; Linux</div>
@@ -139,7 +158,7 @@
       </div>
     <div class="grid grid-2">
       <div class="card card-img">
-        <img src="images/security.jpg" alt="Security Research">
+        <img loading="lazy" decoding="async" src="images/security.jpg" alt="Security Research">
         <div class="card-body">
           <h3>Security Research &amp; Pentesting</h3>
           <div class="role">Ongoing</div>
@@ -156,7 +175,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/ai.jpg" alt="Machine Learning & AI">
+        <img loading="lazy" decoding="async" src="images/ai.jpg" alt="Machine Learning & AI">
         <div class="card-body">
           <h3>Machine Learning &amp; AI</h3>
           <div class="role">Ongoing</div>
@@ -173,7 +192,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/retrogaming.jpg" alt="Retro Gaming">
+        <img loading="lazy" decoding="async" src="images/retrogaming.jpg" alt="Retro Gaming">
         <div class="card-body">
           <h3>Retro Gaming &amp; Emulation</h3>
           <div class="role">Ongoing</div>
@@ -190,7 +209,7 @@
       </div>
 
       <div class="card card-img">
-        <img src="images/rocketry.jpg" alt="Rocketry & Aviation">
+        <img loading="lazy" decoding="async" src="images/rocketry.jpg" alt="Rocketry & Aviation">
         <div class="card-body">
           <h3>Rocketry &amp; Aviation</h3>
           <div class="role">Brophy Clubs &middot; 2025 &ndash; Present</div>
@@ -208,6 +227,30 @@
     </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <a class="nav-brand" href="index.html">SIDAK MANN</a>
+        <p>Founder, engineer, and researcher in Scottsdale, Arizona. Brophy College Preparatory, Class of 2029.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="index.html">About</a>
+        <a href="research.html">Research</a>
+        <a href="businesses.html">Businesses</a>
+        <a href="projects.html">Projects</a>
+        <a href="sports.html">Sports</a>
+        <a href="hobby-projects.html">Fun</a>
+      </nav>
+      <div class="footer-links">
+        <a href="mailto:sidaksmann@gmail.com">sidaksmann@gmail.com</a>
+        <a href="https://github.com/stubbyfowl/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://instagram.com/stubbyfowl/" target="_blank" rel="noopener">Instagram</a>
+        <a href="Sidak_Mann_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+      </div>
+    </div>
+    <div class="footer-base">&copy; 2026 Sidak Mann</div>
+  </footer>
 
 
   <style>
@@ -284,7 +327,12 @@
 
   <script>
     var t = document.getElementById('nav-toggle'), n = document.getElementById('nav-links');
-    if (t) t.addEventListener('click', function() { n.classList.toggle('open'); t.textContent = n.classList.contains('open') ? '✕' : '☰'; });
+    if (t) t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.textContent = open ? '\u2715' : '\u2630';
+      t.setAttribute('aria-expanded', open);
+      t.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    });
 
     (function () {
       var sequence = '';
