@@ -703,6 +703,19 @@ a.card { display: block; text-decoration: none; color: inherit; }
   border-top: 1px solid rgba(255, 255, 255, 0.12);
 }
 
+/* ---------- Fun page: pixel font + runners ---------- */
+.fun-page .page-title { font-family: 'Press Start 2P', monospace; font-size: clamp(30px, 4.4vw, 46px); line-height: 1.25; letter-spacing: 0; color: var(--blue); text-shadow: 4px 4px 0 var(--red); }
+.fun-page .section-head h2 { font-family: 'Press Start 2P', monospace; font-size: clamp(16px, 2vw, 22px); line-height: 1.5; letter-spacing: 0; }
+.fun-page .page-head .eyebrow, .fun-page .section-head .eyebrow { font-family: 'Press Start 2P', monospace; font-size: 10px; letter-spacing: 1px; }
+.runner-lane { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.fun-page main, .fun-page .site-footer { position: relative; z-index: 1; }
+.runner { position: absolute; left: 0; bottom: 10px; animation: run-across 12s linear infinite; }
+.runner .sprite { background-repeat: no-repeat; image-rendering: pixelated; animation-name: run-legs, hop; animation-timing-function: steps(var(--frames), end), cubic-bezier(.3, .7, .4, 1); animation-iteration-count: infinite; }
+@keyframes run-across { from { transform: translateX(-120px); } to { transform: translateX(calc(100vw + 120px)); } }
+@keyframes run-legs { from { background-position: 0 0; } to { background-position: calc(-1 * var(--sheet-w)) 0; } }
+@keyframes hop { 0%, 64%, 100% { transform: translateY(0); } 76% { transform: translateY(-70px); } 88% { transform: translateY(-16px); } }
+@media (prefers-reduced-motion: reduce) { .runner-lane { display: none; } }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
   .tiles { grid-template-columns: repeat(3, 1fr); }
