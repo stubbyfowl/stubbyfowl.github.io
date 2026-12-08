@@ -708,19 +708,11 @@ a.card { display: block; text-decoration: none; color: inherit; }
 .fun-page .page-title { font-family: 'SidakFun', var(--serif); font-size: clamp(56px, 7.5vw, 88px); line-height: 1.05; letter-spacing: 1px; color: var(--blue); text-shadow: 5px 5px 0 var(--red); }
 .fun-page .section-head h2 { font-family: 'SidakFun', var(--serif); font-size: clamp(28px, 3.4vw, 38px); line-height: 1.2; letter-spacing: 0.5px; }
 .fun-page .page-head .eyebrow, .fun-page .section-head .eyebrow { font-family: 'SidakFun', var(--sans); font-size: 13px; letter-spacing: 1.5px; }
-.runner-lane { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-.fun-page main, .fun-page .site-footer { position: relative; z-index: 1; }
-/* Each sprite is a PNG in images/sprites/ with 48x48 frames side by side.
-   To redraw, edit the PNG. To add frames, widen the PNG by 48px per frame and set --frames. */
-.runner { position: absolute; left: 0; bottom: 10px; animation: run-across 13s linear infinite; }
-.runner .sprite { width: 48px; height: 48px; background-repeat: no-repeat; image-rendering: pixelated; animation: run-legs 0.3s steps(var(--frames), end) infinite, hop 3.2s cubic-bezier(.3, .7, .4, 1) infinite; }
-.runner-bot .sprite { --frames: 2; background-image: url(images/sprites/bot.png); }
-.runner-pony { animation-duration: 10s; animation-delay: -5s; }
-.runner-pony .sprite { --frames: 2; background-image: url(images/sprites/pony.png); animation-duration: 0.24s, 4.1s; animation-delay: 0s, -1.4s; }
-@keyframes run-across { from { transform: translateX(-120px); } to { transform: translateX(calc(100vw + 120px)); } }
-@keyframes run-legs { from { background-position: 0 0; } to { background-position: calc(-48px * var(--frames)) 0; } }
-@keyframes hop { 0%, 64%, 100% { transform: translateY(0); } 76% { transform: translateY(-70px); } 88% { transform: translateY(-16px); } }
-@media (prefers-reduced-motion: reduce) { .runner-lane { display: none; } }
+/* Characters: art in images/sprites/*.png (48x48 frames, one row per move), motion in js/actors.js */
+.actor { position: fixed; left: 0; top: 0; z-index: 40; width: 48px; height: 48px; padding: 0; border: 0; background: none; cursor: pointer; will-change: transform; }
+.actor .sprite { display: block; width: 48px; height: 48px; background-repeat: no-repeat; background-size: 192px 336px; image-rendering: pixelated; }
+.actor.flip .sprite { transform: scaleX(-1); }
+.actor:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 1000px) {
